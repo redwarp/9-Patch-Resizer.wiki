@@ -1,0 +1,1 @@
+Welcome to the 9-Patch-Resizer wiki!

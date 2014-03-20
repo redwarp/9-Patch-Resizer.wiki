@@ -1,0 +1,28 @@
+# Changelog
+
+## v1.3.1
+_(05/07/2013)_
+ * It's now possible to change the input and output densities, or create your own (it's a bit complicated at the moment : you need to copy the densities.json from Resizer directory, but can then tweak it as needed)
+
+## v1.2
+_(16/06/2013)_
+ * Add support for red borders (I believe they are used for margins, but I'm not so sure...)
+
+## v1.1.2
+_(21/10/2012)_
+ * Can now input JPG files (will convert them to png)
+
+## v1.1.1
+_(22/07/2012)_
+ * Fixed 9 patch resizing (it wasn't working properly at all !)
+
+## v1.1
+ * Multithread
+ * Check for 9 patch consistency
+ * Display error if cannot load png
+
+## v1.0.1
+ * Build for java 6 instead of 7
+
+## v1.0
+ * Initial release

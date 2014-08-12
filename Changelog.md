@@ -1,3 +1,8 @@
+## v1.3.2
+_(12/08/2014)_
+ * Not only can you change the input and output densities, but you can also save it in one click. It will create a densities.json file in the same folder as Resizer. (<- That's a bit rough, I know)
+ * A few bug fixes, mostly ui things.
+
 ## v1.3.1
 _(05/07/2013)_
  * It's now possible to change the input and output densities, or create your own (it's a bit complicated at the moment : you need to copy the densities.json from Resizer directory, but can then tweak it as needed)

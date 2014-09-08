@@ -1,3 +1,7 @@
+## v1.3.3
+_(08/09/2014)_
+ * Adds command line support thanks to jeanbaptistelab (https://github.com/jeanbaptistelab).
+
 ## v1.3.2
 _(12/08/2014)_
  * Not only can you change the input and output densities, but you can also save it in one click. It will create a densities.json file in the same folder as Resizer. (<- That's a bit rough, I know)

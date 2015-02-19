@@ -1,3 +1,8 @@
+## v1.4.0
+_(19/02/2015)_
+ * 9-Patch Resizer will now be able to resize JPG as well, hopefully. The output will be saved with a 90% quality settings.
+ * Build system re-written to use maven. Bye bye ant.
+
 ## v1.3.3
 _(08/09/2014)_
  * Adds command line support thanks to jeanbaptistelab (https://github.com/jeanbaptistelab).

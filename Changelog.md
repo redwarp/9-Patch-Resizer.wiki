@@ -1,4 +1,8 @@
 ## v1.4.0
+_(21/03/2015)_
+ * Grayscale png wouldn't work properly before. It's now fixed. Quick and dirty fix, bug fix non the less.
+
+## v1.4.0
 _(19/02/2015)_
  * 9-Patch Resizer will now be able to resize JPG as well, hopefully. The output will be saved with a 90% quality settings.
  * Build system re-written to use maven. Bye bye ant.

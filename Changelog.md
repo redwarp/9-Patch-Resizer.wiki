@@ -1,4 +1,4 @@
-## v1.4.0
+## v1.4.1
 _(21/03/2015)_
  * Grayscale png wouldn't work properly before. It's now fixed. Quick and dirty fix, bug fix non the less.
 

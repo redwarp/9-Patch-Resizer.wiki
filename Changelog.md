@@ -1,3 +1,7 @@
+## v1.4.2
+_(01/08/2015)_
+ * Instead of drag'n dropping file, you can also click the blue arrow to select file by hand.
+
 ## v1.4.1
 _(21/03/2015)_
  * Grayscale png wouldn't work properly before. It's now fixed. Quick and dirty fix, bug fix non the less.
